@@ -1,0 +1,1 @@
+Derived Wilson's Theorem (4.4) by inverse pairing and its Converse (4.5), closed the book's gaps for inverse partners and prime-square composites, and completed all 18 Exercises 4.2, citing Lagrange's theorem on polynomial congruences for Exercise 17.

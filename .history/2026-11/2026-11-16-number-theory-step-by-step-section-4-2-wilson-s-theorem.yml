@@ -1,0 +1,65 @@
+date: "2026-11-16"
+title: "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
+session:
+  file: —
+  source: "Number Theory Step by Step (Kuldeep Singh), Chapter 4, Section 4.2"
+  status: completed
+  attempted:
+    - "Complete Section 4.2 (Wilson's Theorem, printed pp. 163-170): the section text and all 18 Exercises 4.2, in book order."
+  explored:
+    - "Anchored the section on Example 4.7 (4! mod 5, 6! mod 7) and paired the inverses of 2..11 mod 13 by hand for Example 4.8 before reading the book's pairing."
+    - "Contrasted computing an inverse mod n via Fermat's Little Theorem (prime modulus only), by trial search, and via Bezout coefficients from the extended Euclidean algorithm, using a=5, n=12."
+    - "Used the n=8, x=3 case to locate where primality enters Lemma (4.3)."
+    - "Closed a gap in the book's proof of Theorem (4.4): why an inverse partner of a in 2..p-2 cannot be 1 or p-1 (uniqueness and symmetry of inverses)."
+    - "Identified a gap in the book's proof of the Converse (4.5): the WLOG d2 > d1 step does not cover n = 4; checked 3! mod 4 directly."
+    - "Exercise 10: extended the converse gap to all prime squares q^2 (n = 25 traced first), using the factors q and 2q for q >= 3."
+    - "Exercise 16: proved the forward direction via x = ((p-1)/2)! generalizing Exercise 9, and the reverse direction two ways (Fermat exponent splitting, and the order of x being 4)."
+    - "Exercise 17: expanded (x-1)(x-2)(x-3)(x-4) mod 5 to x^4 - 1, compared constant terms, and reduced the general factorization to a root-count on the difference polynomial; noted the resemblance to roots of unity in the Number Theoretic Transform session."
+    - "Checked the book's table of contents (no polynomial-congruence section in Chapters 1-4) and Brief Solutions p.375 (answers only for Exercises 4.2 Q1-9) to see whether the book supplies the Exercise 17 factorization step."
+  tried:
+    - "Inverse of a mod n: first proposed a^(p-2) via Fermat's Little Theorem, then trial search over x, before the Bezout-coefficient route."
+    - "Example 4.9(b): zeroed 11! mod 12 using 2*6 rather than the book's 3*4."
+    - "Exercise 6: first proposed starting from 100! (which leaves 95! unknown) before switching to negative residues -1..-5."
+    - "Exercise 7: computed 9! mod 71 by noting 70 divides 9! (9! = 70*5184)."
+    - "Exercise 16 reverse direction: tried (x^m)^2 = x^(p-1) before grouping as (x^2)^m."
+    - "Order divides k: first argued by 'extra d cycles' before the division-algorithm argument."
+  corrections:
+    - "Bezout's identity first stated as the solvability condition of a linear Diophantine equation (d dividing c); then as 'there exist integer coefficients'; the equation s*a + t*b = d was supplied."
+    - "Reducing s*5 + t*12 = 1 mod 12 first gave s*5 + t; corrected to t*12 ≡ 0, leaving 5s ≡ 1."
+    - "Self-inverse residues: first restated the general inverse definition; then claimed no residue mod a prime is its own inverse; corrected via 12*12 = 144 ≡ 1 (mod 13) to exactly 1 and p-1."
+    - "Lemma (4.3) 'either' step first justified by citing Proposition (3.14)(b) (the same statement); Euclid's lemma named after the n=8 contrast (8 divides 2*4, neither factor)."
+    - "Example 4.9(c) check written as -12 ≡ -1 (mod 13); corrected to 2*6 = 12 ≡ -1."
+    - "Converse (4.5) at n = 4: '2 is not -1, so 4 is not prime' (contrapositive of the forward theorem); corrected to the converse's hypothesis failing, so n = 4 is no counterexample."
+    - "Exercise 1(b): least non-negative residue of -2 mod 11 written -9; corrected to 9."
+    - "Exercise 3: reduced 17..25 mod 17 to 8! (factor 17 ≡ 0 missed); corrected to remainder 0."
+    - "Exercise 5: introduced a factor 2 into 22*21*20! without multiplying the right side; then squared both sides and dropped terms; then treated x as 20! instead of 2(20!); resolved via 22 ≡ -1, 21 ≡ -2 giving x ≡ -1 ≡ 22."
+    - "Exercise 7: 5184*70 mod 71 first given as 1, then -1; 5184 = 71*73 + 1 verified after a check was requested."
+    - "Exercise 9: sign of the product -1..-14 stated without the (-1)^14 factor; justified on request."
+    - "Exercise 10: 'squares like 25 or 4' as the uncovered case; corrected via 16 = 2*8 and 36 = 4*9 to prime squares only."
+    - "Exercise 14: final line written 2(p-3) ≡ -1 without the factorial; restated as 2(p-3)! ≡ -1."
+    - "Exercise 16: exponent written (-1)^n instead of (-1)^m; first wrote m^2 = p-1 instead of 2m = p-1; (x^2)^2 ≡ 1 offered as giving m even."
+    - "Exercise 16: -1 ≢ 1 (mod p) justified as 'p dividing p-2 is impossible', then 'only for p = 3'; precise version (p divides 2, so p = 2, excluded) supplied."
+    - "Exercise 16 order route: 'k is the multiplication of the order' restated as 'order divides k'; the minimality of the order ruling out 0 < r < d was supplied after the answer 'only x^0 = 1'."
+    - "Exercise 17: solutions of x^(p-1) - 1 ≡ 0 first given as 'all values'; restated as x = 1..p-1 (x = 0 excluded)."
+    - "Exercise 17: constant term of (x-1)(x-4) given as 5; corrected to 4 ≡ -1 (mod 5). Highest remaining power of the difference polynomial first given as x^(p-1); corrected to at most x^(p-2) after the leading terms cancel."
+    - "Exercise 18: sign relation first reversed (O2 ≡ O1 when m odd); corrected via p = 7. Exponent written (-1)^((p+1)/2) in place of (-1)^m twice; precise version supplied, then restated correctly."
+    - "Session close: 'two groups which are alike' as the structural idea, restated as pairing each residue with its inverse; 'reflexive' corrected to symmetric; Euclid's lemma role in Lemma (4.3) supplied in precise form."
+    - "Session close: intermediate products of (n-1)! mod n claimed to grow to about n*d digits; corrected to reduction mod n keeping them below n, with about n multiplications being exponential in the digit count d."
+    - "'=' used for congruence repeatedly; reminded."
+  bugs_found: —
+  completed:
+    - "Walked through Section 4.2: Definition (3.20)/(3.21) restated, Examples 4.7-4.9, Lemma (4.3), Wilson's Theorem (4.4), Converse (4.5), and the three-case factorial formula."
+    - "Computed the inverse of 5 mod 12 by the extended Euclidean algorithm (1 = 5*5 - 2*12)."
+    - "Completed all 18 Exercises 4.2 in book order, including the double-starred Exercise 16 and starred Exercise 18; answers to Exercises 1-9 match the book's Brief Solutions."
+    - "Exercise 17 completed with Lagrange's theorem on polynomial congruences cited rather than proved."
+    - "Three-part close given: structural argument (inverse pairing, 1 and p-1 left over by Lemma (4.3)), correctness (existence, uniqueness and symmetry of inverses mod p; Euclid's lemma), and cost (about n multiplications, linear in n); corrections at close recorded above."
+  not_completed:
+    - "Proof of Lagrange's theorem on polynomial congruences, cited in Exercise 17; deferred by choice."
+  open_questions:
+    - "Why comparing constant terms in Exercise 17 is valid without showing every middle coefficient vanishes; answered only conditionally on Lagrange's theorem."
+  notes:
+    - "Topic chosen from select-agent candidates: Number Theory Step by Step, Section 4.2: Wilson's Theorem (chosen); BigInteger RSA Cryptosystem; Gaussian Elimination over Z/pZ; Variance Reduction for Monte Carlo Integration; Proving the Pell convergent identity from first principles."
+    - "Dialogue ran from 2026-11-16 to 2026-11-21; dated by its start."
+    - "Section 4.2 has no Supplementary Problems of its own; Supplementary Problems 4 follow Section 4.5."
+    - "The Wilson's Theorem as a Primality Test session (2026-07-24) already covered the pairing proof; it was treated as review."
+    - "src/bin/mod-wilson.md Edge cases corrected during this close: it claimed n = 4 was the only composite not covered by the distinct-factor argument; the prime-square case q >= 3 (factors q and 2q) was added."

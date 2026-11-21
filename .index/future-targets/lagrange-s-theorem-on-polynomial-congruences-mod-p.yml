@@ -1,0 +1,6 @@
+title: "Lagrange's Theorem on Polynomial Congruences mod p"
+status: not-completed
+mentioned_by:
+  - "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
+evidence:
+  - ".history/2026-11/2026-11-16-number-theory-step-by-step-section-4-2-wilson-s-theorem.yml: not_completed names the proof as deferred after it was cited in Exercise 17; src/bin/mod-primitive-root.md also borrows the at-most-k-roots fact without proof."

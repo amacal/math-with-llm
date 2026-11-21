@@ -1,4 +1,4 @@
 concept: "Number Theory Step by Step, Section 4.1: Introduction to Fermat's Little Theorem"
 due_date: "2026-11-17"
-status: "pending"
-result: —
+status: "failed"
+result: "Number Theory Step by Step, Section 4.2 (2026-11-16): Fermat's Little Theorem was named and applied unaided in Exercises 12, 16 and 17 (and its coprimality hypothesis stated in Exercise 12), but in Exercise 17 the solutions of x^(p-1) - 1 ≡ 0 (mod p) were first given as 'all values' (x = 0 included, dropping the hypothesis), corrected on one prompt; Exercise 16's exponent splitting (2m = p-1, grouping as (x^2)^m) needed several guided steps. Strict reading of the no-corrections-tied-to-it rule: failed."

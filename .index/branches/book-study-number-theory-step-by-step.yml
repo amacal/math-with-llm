@@ -12,6 +12,8 @@ sessions:
   - "Number Theory Step by Step, Section 3.4: Chinese Remainder Theorem"
   - "Number Theory Step by Step, Section 3.5: Introduction to Factorization"
   - "Number Theory Step by Step, Section 4.1: Introduction to Fermat's Little Theorem"
+  - "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
 frontier:
-  - "Number Theory Step by Step, Section 4.1: Introduction to Fermat's Little Theorem"
-explicit_future_targets: —
+  - "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
+explicit_future_targets:
+  - "Lagrange's Theorem on Polynomial Congruences mod p"

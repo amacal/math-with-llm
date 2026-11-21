@@ -1,0 +1,4 @@
+concept: "Extended Euclidean GCD"
+due_date: "2026-11-16"
+status: "failed"
+result: "Number Theory Step by Step, Section 4.2 (2026-11-16): Bezout's identity was first stated as the linear Diophantine solvability condition, then as 'there exist integer coefficients'; the equation s*a + t*b = gcd(a, b) was supplied before the back-substitution on (5, 12) was carried out correctly. No cold-run had been scheduled; recorded under the unscheduled-failure rule."

@@ -40,7 +40,11 @@ Computing (n-1)! mod n by iterated multiply-then-reduce takes n-2 multiplication
 
 ## Edge cases
 
-The case n = 4 deserves its own treatment because it is the one place the general composite argument does not directly apply. Writing 4 as 2 times 2 offers only one copy of the factor 2, not two distinct factors, so the "n divides P" argument used for other composites does not go through as stated. Direct computation settles it instead: 3! is 6, which is 2 mod 4, and 2 is not congruent to -1 mod 4 (which is 3), so the test still correctly reports composite. This works because the decision rule only checks non-equality with -1, a strictly weaker requirement than equality with 0, so the general divisibility argument can fail while the numerical outcome for n = 4 still satisfies what the test relies on. The values n = 0 and n = 1 are handled by an explicit guard before the loop, since factorial and modulus are not meaningfully defined for primality there, and both are treated as composite by convention.
+The composite argument needs two distinct factors, so it misses n equal to the square of a prime q. For q at least three, the numbers q and 2q are distinct and both lie below n, because twice q stays smaller than q squared once q exceeds two, so both are separate factors of P and their product is a multiple of n:
+
+$$q \cdot 2q = 2q^2 \equiv 0 \pmod{q^2}.$$
+
+So P is again congruent to 0 mod n. Only q equal to two escapes, since then 2q is four, which is n itself. Direct computation settles n = 4: 3! is 6, which is 2 mod 4, and 2 is not congruent to -1 mod 4 (which is 3), so the test still correctly reports composite, because the decision rule only checks non-equality with -1. The values n = 0 and n = 1 are handled by an explicit guard before the loop and treated as composite by convention.
 
 ## Worked example
 
