@@ -1,0 +1,4 @@
+concept: "Euler's Theorem & Modular Inverse via Exponentiation"
+due_date: "2026-11-03"
+status: "failed"
+result: "Number Theory Step by Step, Section 4.1 (2026-11-03): the order of an element (introduced in src/bin/mod-euler.md) was named 'generator', and the term 'order' was recalled only after being supplied; 'order divides p-1' was first justified only as order <= p-1 and corrected via the division algorithm. No cold-run had been scheduled; recorded retroactively under the unscheduled-failure rule adopted at the 2026-11-14 retro. Still failed at Number Theory Step by Step, Section 4.2 (2026-11-16), Exercise 16: the term 'order' was named unaided, but 'order divides k' was first stated imprecisely, first justified circularly ('extra d cycles'), and the minimality step of the division-algorithm argument was supplied."
