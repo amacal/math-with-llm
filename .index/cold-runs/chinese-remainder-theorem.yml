@@ -1,4 +1,4 @@
 concept: "Chinese Remainder Theorem"
 due_date: "2026-06-25"
-status: "pending"
-result: —
+status: "failed"
+result: "Number Theory Step by Step, Section 4.3 (2026-11-21): in Example 4.16 the step from a^560 ≡ 1 mod 3, 11 and 17 to a^560 ≡ 1 (mod 561) was first given as the theorem name only, reached through prompted divisibility steps, and 'x = 1 satisfies all three congruences, so uniqueness forces x ≡ 1' was supplied; in Exercise 12 (1729) the same step was again stated as uniqueness without naming the solution, and x = 1 was given only after a prompt. Recovered with hints, so failed."

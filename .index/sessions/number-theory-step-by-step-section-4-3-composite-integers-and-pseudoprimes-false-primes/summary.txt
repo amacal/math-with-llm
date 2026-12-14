@@ -1,0 +1,1 @@
+Derived Fermat's Composite Test (4.7) as the contrapositive of Fermat's Little Theorem, studied base-a pseudoprimes and Carmichael numbers, proved that 2^m - 1 divides 2^n - 1 exactly when m divides n, and completed all 21 Exercises 4.3.

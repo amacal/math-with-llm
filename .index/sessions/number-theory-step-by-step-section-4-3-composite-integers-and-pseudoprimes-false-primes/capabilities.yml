@@ -1,0 +1,7 @@
+- "prove-compositeness-via-fermats-composite-test"
+- "verify-base-a-pseudoprimes-by-hand"
+- "factor-2-to-the-n-minus-1-via-divisors-of-n"
+- "prove-2-to-the-m-minus-1-divides-2-to-the-n-minus-1-iff-m-divides-n"
+- "verify-carmichael-numbers-via-fermat-and-crt"
+- "refute-carmichael-with-a-coprime-failing-base"
+- "generate-infinitely-many-base-2-pseudoprimes"

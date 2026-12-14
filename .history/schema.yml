@@ -40,7 +40,7 @@ file_format:
   format: "one YAML mapping per file"
   fields_in_order: [date, title, session]
   field_notes:
-    date: "YYYY-MM-DD, double-quoted — must exactly match the filename's date"
+    date: "YYYY-MM-DD, double-quoted — must exactly match the filename's date. A session spanning several days (paused and resumed) is one entry dated by its start date; record the resume and finish dates as a line in notes"
     title: "exact Concept Title, double-quoted — must exactly match slug_algorithm(title) against the filename's slug"
     session:
       fields_in_order: [file, source, status, attempted, explored, tried, corrections, bugs_found, completed, not_completed, open_questions, notes]

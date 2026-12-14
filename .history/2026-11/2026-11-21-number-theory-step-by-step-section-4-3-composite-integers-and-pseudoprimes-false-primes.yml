@@ -1,0 +1,68 @@
+date: "2026-11-21"
+title: "Number Theory Step by Step, Section 4.3: Composite Integers and Pseudoprimes (False Primes)"
+session:
+  file: —
+  source: "Number Theory Step by Step (Kuldeep Singh), Chapter 4, Section 4.3"
+  status: completed
+  attempted:
+    - "Complete Section 4.3 (Composite Integers and Pseudoprimes (False Primes), printed pp. 171-181): the section text and all 21 Exercises 4.3, in book order."
+  explored:
+    - "Compared the 'n does not divide a' hypothesis of Fermat's Composite Test (4.7) with a gcd(a, n) = 1 version, using 2197 = 13^3 with base 13 (Exercise 1(c)) as the case only the former allows."
+    - "Checked why Definition (4.8)'s gcd(a, n) = 1 condition is implied by the congruence itself (a common divisor d would divide two numbers differing by 1)."
+    - "Anchored the identity behind Proposition (4.9) on (x - 1)(x^2 + x + 1) expanded by hand before choosing the substitution x = 2^m, s = k; checked the 7-divides-14 case as 127 * 129 = 128^2 - 1."
+    - "Traced Example 4.14 (2^18 - 1) by hand, including the 511 * 513 split, trial division of 73 up to sqrt(73), and 63 dividing the final factorization as a cross-check."
+    - "Discussed why bases sharing a factor with 561 (3, 11, 17) must fail, and why 3^560 is not 0 mod 561."
+    - "Exercise 3(a): generalized to every odd composite n being a base-(n-1) pseudoprime and every composite n a base-(n+1) pseudoprime."
+    - "Exercise 7: proved 3 divides 2^(2n) - 1 via three consecutive integers 2^n - 1, 2^n, 2^n + 1, alongside the Proposition (4.9) route."
+    - "Exercise 18(b): observed that mod 7 every coprime base passes (6 divides 216) while mod 31 a base can fail (30 does not divide 216); failing mod one prime factor suffices without CRT."
+    - "Exercise 21: noted 9 cannot be Carmichael because 341 is the smallest base-2 pseudoprime; 25 from Exercise 18(a) as a second counterexample; Korselt's squarefree requirement named."
+  tried:
+    - "Exercise 1(a): first assumed 2^4096 ≡ 1 (mod 4097) before reducing via 2^12 ≡ -1."
+    - "Exercise 1(c): showed 13^2196 ≡ 0 via 2196 = 3 * 732 and 13^3 = 2197."
+    - "Exercise 5: divided 2^20 - 1 by each of 3, 15, 31, 1023 before using the 1023 * 1025 split; factored 2^24 - 1 via 4095 * 4097 and then 63 * 65."
+    - "Exercise 16: gcd(A, A + 2) = gcd(2, A) by one Euclidean step."
+    - "Exercise 18(a): tried base 3 to refute Carmichael (3^3 ≡ 2, 3^24 ≡ 2^8 ≡ 6 mod 25)."
+    - "Exercise 18(b): base 5 first (passes), then base 3 checked mod 7 (passes) before mod 31 (3^216 ≡ 16)."
+    - "Exercise 21: n = 9 with base 2 (2^8 ≡ 4 mod 9)."
+  corrections:
+    - "Contrapositive of Fermat's Little Theorem first stated with gcd(a, n) = 1 in place of 'n does not divide a'; gcd(13, 2197) first given as 169, corrected to 13; which hypothesis/theorem is weaker or stronger was stated imprecisely and supplied."
+    - "Example 4.10: 2^9 mod 511 first given as 512; reduced to 1 on prompt. Example 4.12: residue of 2^340 stated without the exponent split; 340 = 34 * 10 supplied."
+    - "Definition (4.8) gcd question first answered 'd divides n, so n is not prime'; corrected (n = 7, a = 14 has d = 7 with n prime) before the d-divides-1 argument was completed."
+    - "Example 4.13: 3^90 justified by 90 = 9 * 10; restated as 90 = 6 * 15."
+    - "Proposition (4.9): expansion of (x - 1)(x^2 + x + 1) first described as 'reduced'; first substitution x = 2, s = n (factor 1); 2^7 + 1 given as 128; 127 * 129 check reached via difference of squares after 'not sure'; the term 'telescoping' was supplied."
+    - "Example 4.14: m = 1 and m = 18 exclusion first explained vaguely, m = 18 part supplied; 2^9 - 1 given as 127, corrected to 511; 7 dividing 511 first stated as 'perhaps', then justified by 3 dividing 9."
+    - "Example 4.15: factor stated as '2^7 = 1' then '2^7 - 1 = -1'; 127 supplied."
+    - "Carmichael definition first given as the set of bases only; restated in full on prompt. Claim 'a divides n implies a^x ≡ 0 (mod n)' for 3^560 mod 561, corrected against the book's 375; the gcd > 1 contrapositive was supplied."
+    - "Example 4.16: checked whether 3, 11, 17 (rather than p - 1 = 2, 10, 16) divide 560 and answered 'no'; diagnosed and corrected. CRT combination step first given as the theorem name only; 'x = 1 satisfies all three congruences' was supplied."
+    - "Exercise 1(a): 4097 first written 2^12 - 1; 2^4 given as 64, corrected to 16; 2^4096 ≡ 1 assumed circularly, corrected."
+    - "Exercise 1(b): factors of 2^15 - 1 via Proposition (4.9) listed as 2^2 - 1 or 2^5 - 1; corrected to 2^3 - 1 (2 does not divide 15)."
+    - "Exercise 2: second condition first stated as the Carmichael condition (all coprime a); restated for base 2 only; 'haven't we done it in exercise 1?' answered (2047 not covered there)."
+    - "Exercise 3(a): base-(n-1) generalization first phrased with 'n = 0'; restated as n odd."
+    - "Exercise 4(b): divisor of 161051 not found until the alternating-digit test for 11 was prompted."
+    - "Exercise 5: 1025 written '5/5/41'; full products for 5(a) and 5(c) assembled by the tutor."
+    - "Exercise 7: '2n+1' written for 2^n + 1. Exercise 8: '3^3n-1' written for 2^(3n) - 1."
+    - "Exercise 9: 2047 first written 2^12 - 1 and 2^12 given as 2048; 3751 first factored as 7 * 11 * 31, corrected to 11 * 11 * 31 after a check."
+    - "Exercise 10: conclusion written as 'is not a non-trivial factor'; precise conclusion and the monotonicity of 2^x supplied. Proposition (4.10) first assumed already proved."
+    - "Exercise 12: claimed a^1728 ≡ 0 (mod 1729) for a in {7, 13, 19}, restated as ≠ 1; 'x = 1 is the solution' step needed a prompt before being stated."
+    - "Exercise 13: contrapositive of Corollary (4.11) formed on prompt after 'not sure, we have already opposite direction'; n = 0 and n = 1 exclusion explained imprecisely, values supplied."
+    - "Exercise 14: p divides 2^p - 2 first derived from FLT with a = 2 without excluding p = 2 (where p divides a); p = 2 case checked separately on prompt."
+    - "Exercise 16: A = 1 (n = 0) case first missed; n = 1 then called a counterexample; oddness of A ruling out A = 2 supplied."
+    - "Exercises 17, 19, 20: n < 2^n / n + 1 <= 2^n first justified by listing cases; induction step (Exercise 17) and the integer step from n < 2^n (Exercise 19) supplied. Exercise 20: logic first stated as 'sequence increasing so n < 2^n - 1'; order corrected."
+    - "Exercise 18(a): concluded 'not Carmichael' from 7^2 ≡ -1 (mod 25); corrected to first showing 7^24 ≡ 1."
+    - "Exercise 18(b): stated '7 divides 216' when asked why every coprime base passes mod 7 (p rather than p - 1 again); 3^3 given as -3 mod 31, corrected to -4; 4^72 reduced to 4^8 in an unshown step, corrected to 16 via 2^5 ≡ 1; '4^216' written for 3^216; 2^5 written as 31."
+    - "Exercise 19: 2^(2^n) ≡ 1 (mod F_n) instead of -1; 2^(2^n) + 2 ≡ 1 offered as the power of 2; (2^(2^n))^2 written 2^(4^n), corrected to 2^(2^(n+1)); F_n later written with - 1."
+    - "Session close: Fermat's Composite Test stated with modulus p and hypothesis a > 1 (book: n > 1, odd); pseudoprime first stated with exponent n, corrected to n - 1; 'why a result of 1 proves nothing' first answered with trying all odd bases, the converse-of-FLT framing and the Carmichael limitation supplied."  bugs_found: —
+  completed:
+    - "Walked through Section 4.3: Proposition (4.6), Examples 4.10-4.16, Fermat's Composite Test (4.7), Definition (4.8), Proposition (4.9) with its identity, Proposition (4.10), Corollary (4.11), Propositions (4.12) and (4.13), Definition (4.14)."
+    - "Factored 2^18 - 1 = 3^3 * 7 * 19 * 73 by hand (Example 4.14)."
+    - "Completed all 21 Exercises 4.3 in book order, including starred Exercises 19 and 20; Exercises 4 and 5 answers match the book's Brief Solutions (p.375)."
+    - "Proved Proposition (4.10) in Exercise 15 by the division algorithm and reduction mod 2^m - 1, with the minimality step (0 <= 2^r - 1 < 2^m - 1 forces r = 0) given unaided."
+    - "Three-part close given: structural argument (Fermat's Composite Test and the pseudoprime definition), correctness (contrapositive of FLT; converse false via 341), and cost (modular exponentiation, O(log n) multiplications, depending on the bit length of the modulus); corrections at close recorded above."
+  not_completed: —
+  open_questions: —
+  notes:
+    - "Topic chosen from select-agent candidates: Number Theory Step by Step, Section 4.3: Composite Integers and Pseudoprimes (False Primes) (chosen); BigInteger RSA Cryptosystem; BigInteger Miller-Rabin Primality Test; Lagrange's Theorem on Polynomial Congruences mod p; Gaussian Elimination over Z/pZ."
+    - "Dialogue ran from 2026-11-21 to 2026-12-14, paused at Exercise 11 part (I) from 2026-11-24 to 2026-12-12; dated by its start."
+    - "Section 4.3 has no Supplementary Problems of its own; Supplementary Problems 4 follow Section 4.5. Example 4.11 and p.178 forward-reference Supplementary Problems 4, questions 15 and 29."
+    - "Brief Solutions p.375 give answers for Exercises 4.3 Q4 and Q5 only."
+    - "On 2026-12-12, at the user's request, CLAUDE.md 'Teaching style' gained a rule: when citing an earlier result by name or number, restate it in one plain line."
