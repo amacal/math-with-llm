@@ -4,3 +4,4 @@ mentioned_by:
   - "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
 evidence:
   - ".history/2026-11/2026-11-16-number-theory-step-by-step-section-4-2-wilson-s-theorem.yml: not_completed names the proof as deferred after it was cited in Exercise 17; src/bin/mod-primitive-root.md also borrows the at-most-k-roots fact without proof."
+  - ".history/2026-08/2026-08-10-number-theory-step-by-step-section-3-5-introduction-to-factorization.yml: explored and completed record Supplementary Problem 3.23 (Lagrange's theorem on polynomial congruence roots) proved by induction on degree in that book-study session, which the Section 4.2 deferral does not reference; what this target still lacks is a from-scratch coding session (polynomial arithmetic mod p) and a citation back to that proof."

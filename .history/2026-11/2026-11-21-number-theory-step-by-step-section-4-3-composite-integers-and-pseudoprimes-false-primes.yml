@@ -51,7 +51,8 @@ session:
     - "Exercise 18(a): concluded 'not Carmichael' from 7^2 ≡ -1 (mod 25); corrected to first showing 7^24 ≡ 1."
     - "Exercise 18(b): stated '7 divides 216' when asked why every coprime base passes mod 7 (p rather than p - 1 again); 3^3 given as -3 mod 31, corrected to -4; 4^72 reduced to 4^8 in an unshown step, corrected to 16 via 2^5 ≡ 1; '4^216' written for 3^216; 2^5 written as 31."
     - "Exercise 19: 2^(2^n) ≡ 1 (mod F_n) instead of -1; 2^(2^n) + 2 ≡ 1 offered as the power of 2; (2^(2^n))^2 written 2^(4^n), corrected to 2^(2^(n+1)); F_n later written with - 1."
-    - "Session close: Fermat's Composite Test stated with modulus p and hypothesis a > 1 (book: n > 1, odd); pseudoprime first stated with exponent n, corrected to n - 1; 'why a result of 1 proves nothing' first answered with trying all odd bases, the converse-of-FLT framing and the Carmichael limitation supplied."  bugs_found: —
+    - "Session close: Fermat's Composite Test stated with modulus p and hypothesis a > 1 (book: n > 1, odd); pseudoprime first stated with exponent n, corrected to n - 1; 'why a result of 1 proves nothing' first answered with trying all odd bases, the converse-of-FLT framing and the Carmichael limitation supplied."
+  bugs_found: —
   completed:
     - "Walked through Section 4.3: Proposition (4.6), Examples 4.10-4.16, Fermat's Composite Test (4.7), Definition (4.8), Proposition (4.9) with its identity, Proposition (4.10), Corollary (4.11), Propositions (4.12) and (4.13), Definition (4.14)."
     - "Factored 2^18 - 1 = 3^3 * 7 * 19 * 73 by hand (Example 4.14)."

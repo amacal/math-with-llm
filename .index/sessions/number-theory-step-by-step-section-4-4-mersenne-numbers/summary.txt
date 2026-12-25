@@ -1,0 +1,1 @@
+Studied Mersenne numbers: proved Proposition (4.18) and Corollary (4.21)(a), cited the mod-8 quadratic-residue fact behind Propositions (4.19) and (4.24), separated the sufficient Germain-prime criteria from the necessary 2kq + 1 and mod-8 conditions on factors, proved Proposition (4.23) via the order of 2 and Fermat's Little Theorem, and completed all 18 Exercises 4.4.

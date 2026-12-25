@@ -1,0 +1,4 @@
+concept: "Quadratic Residues & the Legendre Symbol via Euler's Criterion"
+due_date: "2026-12-18"
+status: "failed"
+result: "Number Theory Step by Step, Section 4.4 (2026-12-18): asked where a^((p-1)/2) mod p had appeared before and what its sign means, the answer was only 'something about quadratic residues'; after the tutor named the session and defined a quadratic residue, computing a^((p-1)/2) for a ≡ y^2 was not recalled and was reached only after a step-down to (y^2)^((p-1)/2) = y^(p-1); the full criterion was then stated by the tutor. No cold-run had been scheduled; recorded under the unscheduled-failure rule."
