@@ -1,9 +1,9 @@
 FROM mcr.microsoft.com/devcontainers/rust:bookworm
 USER vscode
 
-RUN sudo apt-get update
-RUN sudo apt-get upgrade -y
-RUN sudo apt-get install -y poppler-utils
+RUN sudo apt-get update \
+    && sudo apt-get upgrade -y \
+    && sudo apt-get install -y poppler-utils
 
 RUN GH_RELEASE=$(curl -fsSL https://api.github.com/repos/cli/cli/releases/latest) \
     && GH_DEB=$(echo "$GH_RELEASE" | grep -o 'https://[^"]*linux_amd64\.deb' | head -1) \

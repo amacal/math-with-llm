@@ -151,7 +151,9 @@ directory_layout:
       afterward, unlike future-targets: a resolved check is itself the permanent evidence
       record this whole mechanism exists to produce. On passed, the concept's own
       sessions/<slug>/meta.yml status field is promoted from demonstrated to retained in
-      the same close.
+      the same close. A failed check is not final: a later close may re-judge it passed on
+      genuinely unaided, correct use (or record a further failure), always appending the new
+      evidence to result rather than overwriting the earlier outcome.
 
   open_gaps:
     path: ".index/open-gaps/<category>/<slug>.yml"
@@ -250,4 +252,5 @@ validation:
     - "meta.yml's status field is exactly demonstrated or retained; retained only ever set as the direct result of a cold-runs/<slug>.yml resolving to status: passed for that exact title"
     - "every cold-runs/<slug>.yml's concept field resolves to a real sessions/*/meta.yml title"
     - "no cold-runs/<slug>.yml is ever deleted — status pending/passed/failed are the only transitions, never a removed file"
+    - "every .yml file under .index/ parses as YAML — the one check Grep/Glob cannot answer, so run it as a direct read-only one-liner (not a maintained script): python3 -c \"import yaml,glob; [yaml.safe_load(open(f)) for f in glob.glob('.index/**/*.yml', recursive=True)]\""
     - "every cross_repo_links.yml entry's repo/title pair, if independently re-checked, is plausible against that sibling's own current .index/ (spot-check, not exhaustive) — evidence_status_there is never a guess"

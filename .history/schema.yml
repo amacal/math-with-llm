@@ -100,3 +100,4 @@ validation:
     - "every list_field is either the scalar — or a non-empty YAML list, never mixed"
     - "book-study entries have bugs_found: — and file: —; implementation entries have source: —"
     - "no entry file other than the one just written was modified this session, unless the change matches one of the immutability rule's explicit exceptions"
+    - "every .yml file under .history/ parses as YAML — the one check Grep/Glob cannot answer, so run it as a direct read-only one-liner (not a maintained script): python3 -c \"import yaml,glob; [yaml.safe_load(open(f)) for f in glob.glob('.history/**/*.yml', recursive=True)]\""
