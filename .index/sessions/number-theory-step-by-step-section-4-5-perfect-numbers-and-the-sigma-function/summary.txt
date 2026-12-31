@@ -1,0 +1,1 @@
+Studied perfect numbers and the sigma function: proved that Mersenne primes give perfect numbers and that every even perfect number has that form, derived the prime-power formula and multiplicativity of sigma from the divisor grid, applied the Lucas-Lehmer test to 2^13 - 1, and completed all 16 Exercises 4.5 and all 32 Supplementary Problems 4.

@@ -15,7 +15,8 @@ sessions:
   - "Number Theory Step by Step, Section 4.2: Wilson's Theorem"
   - "Number Theory Step by Step, Section 4.3: Composite Integers and Pseudoprimes (False Primes)"
   - "Number Theory Step by Step, Section 4.4: Mersenne Numbers"
+  - "Number Theory Step by Step, Section 4.5: Perfect Numbers and the Sigma Function"
 frontier:
-  - "Number Theory Step by Step, Section 4.4: Mersenne Numbers"
+  - "Number Theory Step by Step, Section 4.5: Perfect Numbers and the Sigma Function"
 explicit_future_targets:
   - "Lagrange's Theorem on Polynomial Congruences mod p"
